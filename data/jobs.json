@@ -2705,7 +2705,7 @@
    "level": "Senior / Lead",
    "id": "f215d6eed4f6",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-08",
    "status": "",
    "salary": "$155,600 - $233,400",
    "region": "US",
@@ -4470,7 +4470,7 @@
    "category": "研发·计算/生信/ML",
    "id": "be66eddee306",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-08",
    "status": ""
   },
   "88f7ddb1bfdd": {
@@ -5244,9 +5244,11 @@
    "source": "Workday",
    "kind": "industry",
    "role": "industry",
-   "score": 6,
+   "score": 9,
    "hits": [
-    "bioinformatic"
+    "bioinformatic",
+    "genomic",
+    "machine learning"
    ],
    "level": "Senior",
    "salary": "$129,400 - $194,000",
@@ -5254,7 +5256,7 @@
    "category": "研发·计算/生信/ML",
    "id": "9bf165eda32a",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-08",
    "status": ""
   },
   "f7c77d8baff0": {
@@ -10188,15 +10190,231 @@
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": ""
+  },
+  "8f8783ef7267": {
+   "title": "Professor of Innate Immunity and Immunology",
+   "org": "Penn State College of Medicine",
+   "location": "Hershey, PA",
+   "url": "https://www.higheredjobs.com/details.cfm?JobCode=179630012",
+   "description": "[Medical Research] Penn State College of Medicine (Hershey, PA)",
+   "posted": "2026-12-01",
+   "deadline": "",
+   "source": "HigherEdJobs",
+   "kind": "faculty",
+   "role": "faculty",
+   "score": 2,
+   "hits": [
+    "immunolog"
+   ],
+   "level": "Faculty / PI",
+   "salary": "",
+   "region": "US",
+   "id": "8f8783ef7267",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "status": ""
+  },
+  "665fdac6d4b7": {
+   "title": "Assistant Professor in Histories of Information and Data Sciences, Computing, and Artificial Intelligence",
+   "org": "Worcester Polytechnic Institute",
+   "location": "Worcester, MA",
+   "url": "https://www.higheredjobs.com/details.cfm?JobCode=179634960",
+   "description": "[Data Science] Worcester Polytechnic Institute (Worcester, MA)",
+   "posted": "2026-12-07",
+   "deadline": "",
+   "source": "HigherEdJobs",
+   "kind": "faculty",
+   "role": "faculty",
+   "score": 2,
+   "hits": [
+    "data scien"
+   ],
+   "level": "Tenure-track / Asst Prof",
+   "salary": "",
+   "region": "US",
+   "id": "665fdac6d4b7",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "status": ""
+  },
+  "53266042e435": {
+   "title": "Associate or Full Professor of Data Science - AI for Special Education and Accessibility",
+   "org": "Old Dominion University",
+   "location": "Norfolk, VA",
+   "url": "https://www.higheredjobs.com/details.cfm?JobCode=179634026",
+   "description": "[Data Science] Old Dominion University (Norfolk, VA)",
+   "posted": "2026-12-05",
+   "deadline": "",
+   "source": "HigherEdJobs",
+   "kind": "faculty",
+   "role": "faculty",
+   "score": 2,
+   "hits": [
+    "data scien"
+   ],
+   "level": "Faculty / PI",
+   "salary": "",
+   "region": "US",
+   "id": "53266042e435",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "status": ""
+  },
+  "ebf251b7e6ee": {
+   "title": "Faculty of Environmental Science and Engineering",
+   "org": "VinUniversity — College of Engineering and Computer Science",
+   "location": "Hanoi, Remote / Other / Non-US 100000, Viet Nam",
+   "url": "https://academicjobsonline.org/ajo/VinUniversity/College%20of%20Engineering%20and%20Computer%20Science/33629",
+   "description": "[Non tenure-track faculty] ABOUT VINUNIVERSITY VinUniversity (VinUni) is the first private, not-for-profit Vietnamese university established based on international standards. The university integrates the models of excellent international universities with the unique cultural and economic characteristics of Vietnam, to make a breakthrough in Vietnamese higher education and to become a world-class university. The University has built strategic collaborations with Cornell University and the University of Pennsylvania — a choice that speaks to our commitment to excellence, innovation in research and teaching, and to making a difference in the world. VinUni comprises of College of Arts and Sciences; College of Business and Management; College of Engineering and Computer Science; and College of Health Sciences. VinUni’s founding benefactor - Vingroup is one of the biggest private conglomerates in Asia with the largest market capitalization value in Vietnam. As a multisector corporation, Vingroup focuses on three main areas: Industrials & Technology; Real Estate & Services; Infrastructure; Green Energy; and Social Enterprises. VinUni is proud to be a part of the Vingroup ecosystem, giving its students the opportunities to connect with pioneering companies (such as VinFast, Vinpearl, Vinmec, Vinschool, and Vinhomes) and a dynamic entrepreneurial ecosystem (such as VinVenture, VinMotion, or VinRobotics, VinSpace…). In September 2024, VinUni became the youngest and fastest university in the world to achieve QS ",
+   "posted": "2026-12-08",
+   "deadline": "2027-06-08 (listed until)",
+   "source": "AcademicJobsOnline",
+   "kind": "faculty",
+   "role": "faculty",
+   "score": 2,
+   "hits": [
+    "data scien",
+    "machine learning"
+   ],
+   "level": "Faculty / PI",
+   "salary": "",
+   "region": "US",
+   "id": "ebf251b7e6ee",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "status": ""
+  },
+  "497d2ee41663": {
+   "title": "Sr. Bioinformatics Scientist",
+   "org": "Illumina",
+   "location": "US - California - San Diego",
+   "url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---California---San-Diego/Sr-Bioinformatics-Scientist_44070-JOB",
+   "description": "",
+   "posted": "",
+   "deadline": "",
+   "source": "Workday",
+   "kind": "industry",
+   "role": "industry",
+   "score": 6,
+   "hits": [
+    "bioinformatic"
+   ],
+   "level": "Scientist",
+   "salary": "",
+   "region": "US",
+   "category": "研发·计算/生信/ML",
+   "id": "497d2ee41663",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "status": ""
+  },
+  "fe6bc4ea82a8": {
+   "title": "Senior Bioinformatics Scientist -- DNA/RNA Secondary Analysis Algorithms",
+   "org": "Illumina",
+   "location": "2 Locations",
+   "url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---California---San-Diego/Senior-Bioinformatics-Scientist----DNA-RNA-Secondary-Analysis-Algorithms_44068-JOB",
+   "description": "",
+   "posted": "",
+   "deadline": "",
+   "source": "Workday",
+   "kind": "industry",
+   "role": "industry",
+   "score": 6,
+   "hits": [
+    "bioinformatic"
+   ],
+   "level": "Senior",
+   "salary": "",
+   "region": "未知",
+   "category": "研发·计算/生信/ML",
+   "id": "fe6bc4ea82a8",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "status": ""
+  },
+  "e012512264ab": {
+   "title": "Sr. Clinical Genomic Scientist, Gene & Variant Curation Strategy",
+   "org": "Illumina",
+   "location": "US - California - San Diego",
+   "url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---California---San-Diego/Sr-Clinical-Genomic-Scientist--Gene---Variant-Curation-Strategy_43991-JOB-1",
+   "description": "What if the work you did every day could impact the lives of people you know? Or all of humanity? At Illumina, we are expanding access to genomic technology to realize health equity for billions of people around the world. Our efforts enable life-changing discoveries that are transforming human health through the early detection and diagnosis of diseases and new treatment options for patients. Working at Illumina means being part of something bigger than yourself. Every person, in every role, has the opportunity to make a difference. Surrounded by extraordinary people, inspiring leaders, and world changing projects, you will do more and become more than you ever thought possible. Illumina Laboratory Services is seeking an exceptional Sr. Clinical Genomic Scientist to serve as part of the clinical laboratory’s Medical Genomics team focused on driving test development and maintenance for ILS’ clinical testing portfolio including clinical whole genome sequencing for rare genetic disease, panel-based diagnostic genetic testing or population genetic screening, and clinical oncology testing. This role provides leadership in gene panel development, gene-disease validity assessments, variant interpretation protocol design, and external community engagements related to interpretation of genetic disease testing and clinical oncology testing (e.g. ClinGen, ClinVar, etc.)The Sr Clinical Genomics Scientist develops scalable methodologies and curation protocols that support the laboratory’",
+   "posted": "2026-12-03",
+   "deadline": "",
+   "source": "Workday",
+   "kind": "industry",
+   "role": "industry",
+   "score": 10,
+   "hits": [
+    "bioinformatic",
+    "genomic",
+    "oncolog",
+    "whole genome sequencing"
+   ],
+   "level": "Scientist",
+   "salary": "$107,700 - $161,500",
+   "region": "US",
+   "category": "临床/转化/医学",
+   "id": "e012512264ab",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "status": ""
+  },
+  "9b456b289c3f": {
+   "title": "Associate Director, ILS Scientific Development and Activation",
+   "org": "Illumina",
+   "location": "US - California - San Diego",
+   "url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---California---San-Diego/Associate-Director--ILS-Scientific-Development-and-Activation_43934-JOB-1",
+   "description": "What if the work you did every day could impact the lives of people you know? Or all of humanity? At Illumina, we are expanding access to genomic technology to realize health equity for billions of people around the world. Our efforts enable life-changing discoveries that are transforming human health through the early detection and diagnosis of diseases and new treatment options for patients. Working at Illumina means being part of something bigger than yourself. Every person, in every role, has the opportunity to make a difference. Surrounded by extraordinary people, inspiring leaders, and world changing projects, you will do more and become more than you ever thought possible. The Associate Director, Illumina Lab Services (ILS) Scientific Development and Activation will lead a multidisciplinary team responsible for translating scientific innovation, emerging technologies and customer needs into new ILS capabilities and applications. The role will enable adoption of new Illumina technologies, incubate new applications and respond rapidly to strategic opportunities, using focused pilots, workflow development and evidence generation to demonstrate technical and customer value. The Associate Director will provide the critical bridge from innovation to scalable delivery, partnering closely with Portfolio and Business Unit leaders, Commercial, Alliances, R&D and the internal ILS stakeholders with a view to scale. Success requires strong scientific credibility, technical curiosit",
+   "posted": "2026-12-04",
+   "deadline": "",
+   "source": "Workday",
+   "kind": "industry",
+   "role": "industry",
+   "score": 7,
+   "hits": [
+    "bioinformatic",
+    "genomic",
+    "multiomic"
+   ],
+   "level": "Senior / Lead",
+   "salary": "$170,600 - $255,800",
+   "region": "US",
+   "category": "产品/市场/商务",
+   "id": "9b456b289c3f",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "status": ""
+  },
+  "1d8aa673b1cb": {
+   "title": "Senior Scientist (Assay R&D)",
+   "org": "Illumina",
+   "location": "Singapore - Woodlands - NorthCoast",
+   "url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/Singapore---Woodlands---NorthCoast/Senior-Scientist--Assay-R-D-_44026-JOB",
+   "description": "What if the work you did every day could impact the lives of people you know? Or all of humanity? At Illumina, we are expanding access to genomic technology to realize health equity for billions of people around the world. Our efforts enable life-changing discoveries that are transforming human health through the early detection and diagnosis of diseases and new treatment options for patients. Working at Illumina means being part of something bigger than yourself. Every person, in every role, has the opportunity to make a difference. Surrounded by extraordinary people, inspiring leaders, and world changing projects, you will do more and become more than you ever thought possible. This is a unique opportunity to join Illumina’s Assay R&D team at the frontier of innovation in next-generation sequencing and multiomics. As a Senior Scientist, you will lead the development and characterization of tissue-based workflows for next-generation multiomic assays, generate data that informs product decisions, and partner with cross-functional teams to improve assay performance and robustness. Listed responsibilities are an essential, but not exhaustive, list of the usual duties associated with the position. Individual responsibilities may change based on business needs. Responsibilities: Lead the development, optimization, and characterization of multiomic workflows using FFPE tissue, while maintaining a strong hands-on laboratory presence. Design, execute, and interpret complex studies o",
+   "posted": "2026-12-07",
+   "deadline": "",
+   "source": "Workday",
+   "kind": "industry",
+   "role": "industry",
+   "score": 10,
+   "hits": [
+    "bioinformatic",
+    "data scien",
+    "genomic",
+    "multiomic",
+    "spatial transcriptom"
+   ],
+   "level": "Senior",
+   "salary": "",
+   "region": "非美国",
+   "category": "研发·生物/湿实验",
+   "id": "1d8aa673b1cb",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "status": ""
   }
  },
  "runs": [
-  {
-   "at": "2026-10-08T17:55",
-   "fetched": 164,
-   "new": 4,
-   "total": 209
-  },
   {
    "at": "2026-10-09T17:29",
    "fetched": 169,
@@ -10550,6 +10768,12 @@
    "fetched": 88,
    "new": 2,
    "total": 398
+  },
+  {
+   "at": "2026-12-08T22:27",
+   "fetched": 98,
+   "new": 9,
+   "total": 407
   }
  ]
 }

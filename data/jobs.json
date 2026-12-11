@@ -1271,7 +1271,7 @@
    "level": "Senior / Lead",
    "id": "dfdfc42db281",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": "",
    "salary": "$305,800- $392,100",
    "region": "US",
@@ -1300,7 +1300,7 @@
    "level": "Senior / Lead",
    "id": "bae5d342f2c7",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": "",
    "salary": "$337,700- $432,900",
    "region": "US",
@@ -1326,7 +1326,7 @@
    "level": "Scientist",
    "id": "537daea661b7",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": "",
    "salary": "$ 170,000 - $ 247,000",
    "region": "US",
@@ -1406,7 +1406,7 @@
    "level": "Scientist",
    "id": "1459e0a1a4c7",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": "",
    "salary": "",
    "region": "US",
@@ -1466,7 +1466,7 @@
    "level": "Senior / Lead",
    "id": "f3d6d0eee942",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": "",
    "salary": "$380,000-$420,000",
    "region": "US",
@@ -1491,7 +1491,7 @@
    "level": "Senior / Lead",
    "id": "bbf61f9169df",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": "",
    "salary": "$147,500 - $181,500",
    "region": "US",
@@ -1580,7 +1580,7 @@
    "level": "Scientist",
    "id": "50c2906fb2ca",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": "",
    "salary": "$121,250 to $159,500",
    "region": "US",
@@ -1638,7 +1638,7 @@
    "level": "Senior / Lead",
    "id": "f65a53313495",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": "",
    "salary": "$263,500 to $325,500",
    "region": "US",
@@ -1839,7 +1839,7 @@
    "level": "Senior / Lead",
    "id": "1522c19c3186",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": "",
    "salary": "",
    "region": "US",
@@ -1866,7 +1866,7 @@
    "level": "Scientist",
    "id": "33ab3684e31d",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": "",
    "salary": "",
    "region": "非美国",
@@ -1892,7 +1892,7 @@
    "level": "Scientist",
    "id": "750502d11671",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": "",
    "salary": "",
    "region": "非美国",
@@ -2292,7 +2292,7 @@
    "level": "Senior / Lead",
    "id": "3bae5bd41e54",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": "",
    "salary": "$204,000",
    "region": "US",
@@ -2348,7 +2348,7 @@
    "level": "Scientist",
    "id": "709a35beb89d",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": "",
    "salary": "$228,000",
    "region": "US",
@@ -2401,7 +2401,7 @@
    "level": "Senior",
    "id": "28e1e5b4ebc0",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": "",
    "salary": "$268,000",
    "region": "US",
@@ -2510,7 +2510,7 @@
    "level": "Scientist",
    "id": "7961bde2ef20",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": "",
    "salary": "$130,600 – $183,800",
    "region": "US",
@@ -3234,7 +3234,8 @@
    "status": "",
    "salary": "$93,600",
    "region": "US",
-   "category": "药物设计/化学/蛋白"
+   "category": "药物设计/化学/蛋白",
+   "closed": true
   },
   "1f39a945f4f2": {
    "title": "Principal ML/AI Cheminformatics Scientist",
@@ -4826,7 +4827,7 @@
    "category": "产品/市场/商务",
    "id": "cbe2f8ef8750",
    "first_seen": "2026-10-06",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "341167e2a28b": {
@@ -4882,7 +4883,8 @@
    "id": "5f33dc100eb3",
    "first_seen": "2026-10-06",
    "last_seen": "2026-11-26",
-   "status": ""
+   "status": "",
+   "closed": true
   },
   "d31a65df5126": {
    "title": "Associate Director, AI & Automation Catalyst",
@@ -5364,7 +5366,7 @@
    "category": "临床/转化/医学",
    "id": "e2dce5e64a1d",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "8b1eb843012c": {
@@ -5598,7 +5600,7 @@
    "category": "研发·计算/生信/ML",
    "id": "0510abcf21c6",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "ea57e4948146": {
@@ -6268,7 +6270,7 @@
    "category": "研发·计算/生信/ML",
    "id": "e1083688a5c4",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "4896b872fe7a": {
@@ -6826,7 +6828,7 @@
    "region": "US",
    "id": "f9ed1d6031ef",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "9b2641097e4f": {
@@ -6951,7 +6953,7 @@
    "category": "药物设计/化学/蛋白",
    "id": "72f825d15ebf",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "5ca434ae13b9": {
@@ -7005,7 +7007,7 @@
    "category": "药物设计/化学/蛋白",
    "id": "b7ea91f9a2b6",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "3d3e12421d41": {
@@ -7109,7 +7111,7 @@
    "category": "研发·计算/生信/ML",
    "id": "7a460ea5de5b",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "b668e0e6e457": {
@@ -7185,7 +7187,7 @@
    "category": "研发·计算/生信/ML",
    "id": "80f1e72eda05",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "8e7ba036577b": {
@@ -7319,7 +7321,7 @@
    "category": "研发·生物/湿实验",
    "id": "00e60851af1a",
    "first_seen": "2026-10-24",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "8060153120b2": {
@@ -7343,7 +7345,7 @@
    "region": "US",
    "id": "8060153120b2",
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "26d7478f1fbc": {
@@ -7416,7 +7418,7 @@
    "category": "软件/数据工程",
    "id": "835d48efd535",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "646ef97fc766": {
@@ -7439,7 +7441,7 @@
    "region": "US",
    "id": "646ef97fc766",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "c6cea2fb03d3": {
@@ -7463,7 +7465,8 @@
    "id": "c6cea2fb03d3",
    "first_seen": "2026-10-27",
    "last_seen": "2026-11-26",
-   "status": ""
+   "status": "",
+   "closed": true
   },
   "c40938238f7e": {
    "title": "Full-Time Faculty Position in Artificial Intelligence/ Machine Learning",
@@ -7487,7 +7490,8 @@
    "id": "c40938238f7e",
    "first_seen": "2026-10-27",
    "last_seen": "2026-11-26",
-   "status": ""
+   "status": "",
+   "closed": true
   },
   "dfc009025569": {
    "title": "Assistant Professor, Tenure Track",
@@ -7510,7 +7514,8 @@
    "id": "dfc009025569",
    "first_seen": "2026-10-28",
    "last_seen": "2026-11-26",
-   "status": ""
+   "status": "",
+   "closed": true
   },
   "71dc8380fc57": {
    "title": "Faculty Position and Chair, Center for Data Science, NYU Courant Institute School",
@@ -7533,7 +7538,8 @@
    "id": "71dc8380fc57",
    "first_seen": "2026-10-28",
    "last_seen": "2026-11-26",
-   "status": ""
+   "status": "",
+   "closed": true
   },
   "67fdb8b424c4": {
    "title": "Assistant Professor of Biology (Immunology)",
@@ -7582,7 +7588,7 @@
    "category": "研发·计算/生信/ML",
    "id": "e5c9dc52c735",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "fc3c80d5d960": {
@@ -8007,7 +8013,7 @@
    "category": "临床/转化/医学",
    "id": "6cb65c7bdf45",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "7e05f743145e": {
@@ -8230,7 +8236,7 @@
    "category": "研发·生物/湿实验",
    "id": "31129cbc9e0f",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "b4be104f506c": {
@@ -8398,7 +8404,7 @@
    "category": "项目/运营/管理",
    "id": "7630b166c47d",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "91d6d9d33e0d": {
@@ -8597,7 +8603,7 @@
    "category": "临床/转化/医学",
    "id": "228458b40a53",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "5f6dbdd86f85": {
@@ -8637,7 +8643,7 @@
    "org": "Rockford University",
    "location": "Rockford, IL",
    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179614652",
-   "description": "[Data Science] Rockford University (Rockford, IL)",
+   "description": "[Computer Science] Rockford University (Rockford, IL)",
    "posted": "2026-11-11",
    "deadline": "",
    "source": "HigherEdJobs",
@@ -8652,7 +8658,7 @@
    "region": "US",
    "id": "1f6a6ee51037",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "5651f7da97ff": {
@@ -8676,7 +8682,7 @@
    "region": "未知",
    "id": "5651f7da97ff",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "c67efd271a06": {
@@ -8700,7 +8706,7 @@
    "region": "未知",
    "id": "c67efd271a06",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "f5463093ae8e": {
@@ -8724,7 +8730,7 @@
    "region": "未知",
    "id": "f5463093ae8e",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "803511c96b72": {
@@ -8799,7 +8805,7 @@
    "region": "US",
    "id": "e6fedd81d7a2",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "10dfa9f8ea26": {
@@ -8826,7 +8832,7 @@
    "category": "临床/转化/医学",
    "id": "10dfa9f8ea26",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "3ba87611a91b": {
@@ -8903,7 +8909,7 @@
    "region": "US",
    "id": "b53eff37e712",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "71d56cf0f463": {
@@ -8926,7 +8932,7 @@
    "region": "US",
    "id": "71d56cf0f463",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "04dd17dd4429": {
@@ -8949,7 +8955,7 @@
    "region": "US",
    "id": "04dd17dd4429",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "b586e70021f7": {
@@ -8972,7 +8978,7 @@
    "region": "US",
    "id": "b586e70021f7",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "45e979c8fc91": {
@@ -9048,7 +9054,7 @@
    "region": "US",
    "id": "5c3a0989f649",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "009bd2ddc9b7": {
@@ -9072,7 +9078,7 @@
    "region": "未知",
    "id": "009bd2ddc9b7",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "76ff4fc63480": {
@@ -9099,7 +9105,7 @@
    "category": "研发·计算/生信/ML",
    "id": "76ff4fc63480",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "f9a3411c6fe3": {
@@ -9125,7 +9131,7 @@
    "category": "研发·计算/生信/ML",
    "id": "f9a3411c6fe3",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "b0d90f99bbe3": {
@@ -9171,7 +9177,7 @@
    "region": "US",
    "id": "312b058cd793",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "a793726a7dc5": {
@@ -9194,7 +9200,7 @@
    "region": "US",
    "id": "a793726a7dc5",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "2245eede5e31": {
@@ -9202,7 +9208,7 @@
    "org": "Augusta University",
    "location": "Augusta, GA",
    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179618998",
-   "description": "[Data Science] Augusta University (Augusta, GA)",
+   "description": "[Public and Environmental Health] Augusta University (Augusta, GA)",
    "posted": "2026-11-17",
    "deadline": "",
    "source": "HigherEdJobs",
@@ -9217,7 +9223,7 @@
    "region": "US",
    "id": "2245eede5e31",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "3df58609b61b": {
@@ -9241,7 +9247,7 @@
    "region": "未知",
    "id": "3df58609b61b",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "49e7432df0e5": {
@@ -9264,7 +9270,7 @@
    "region": "US",
    "id": "49e7432df0e5",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "3b9763bf5ff0": {
@@ -9287,7 +9293,7 @@
    "region": "未知",
    "id": "3b9763bf5ff0",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "796a4de2c4e5": {
@@ -9310,7 +9316,7 @@
    "region": "未知",
    "id": "796a4de2c4e5",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "03beeb3db260": {
@@ -9335,7 +9341,7 @@
    "region": "US",
    "id": "03beeb3db260",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "9a9c02ce88a6": {
@@ -9361,7 +9367,7 @@
    "category": "研发·生物/湿实验",
    "id": "9a9c02ce88a6",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "f7d28737f7f6": {
@@ -9384,7 +9390,7 @@
    "region": "US",
    "id": "f7d28737f7f6",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "ffbcb230fa88": {
@@ -9408,7 +9414,7 @@
    "region": "未知",
    "id": "ffbcb230fa88",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "cddfc3167325": {
@@ -9433,7 +9439,7 @@
    "region": "未知",
    "id": "cddfc3167325",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "0dd2bdd5eb7b": {
@@ -9458,7 +9464,7 @@
    "region": "未知",
    "id": "0dd2bdd5eb7b",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "40684cceed4a": {
@@ -9510,7 +9516,7 @@
    "region": "US",
    "id": "0568bf7c889a",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "f8bf47a84147": {
@@ -9533,7 +9539,7 @@
    "region": "US",
    "id": "f8bf47a84147",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "cfcec01a4bd5": {
@@ -9558,7 +9564,7 @@
    "region": "未知",
    "id": "cfcec01a4bd5",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "b3001a8c3712": {
@@ -9581,7 +9587,7 @@
    "region": "US",
    "id": "b3001a8c3712",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "d75c64aac897": {
@@ -9589,7 +9595,7 @@
    "org": "New York University",
    "location": "New York, NY",
    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179622641",
-   "description": "[Data Science] New York University (New York, NY)",
+   "description": "[Computer Science] New York University (New York, NY)",
    "posted": "2026-11-19",
    "deadline": "",
    "source": "HigherEdJobs",
@@ -9604,7 +9610,7 @@
    "region": "US",
    "id": "d75c64aac897",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "d410d0a8b64e": {
@@ -9631,7 +9637,7 @@
    "category": "临床/转化/医学",
    "id": "d410d0a8b64e",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "8e50409bd420": {
@@ -9736,7 +9742,7 @@
    "region": "US",
    "id": "51539d2b0835",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "9f2a906d7ba3": {
@@ -9759,7 +9765,7 @@
    "region": "US",
    "id": "9f2a906d7ba3",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "ea9af1656966": {
@@ -9782,7 +9788,7 @@
    "region": "US",
    "id": "ea9af1656966",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "bdadaf29aafe": {
@@ -9808,7 +9814,8 @@
    "id": "bdadaf29aafe",
    "first_seen": "2026-11-26",
    "last_seen": "2026-11-26",
-   "status": ""
+   "status": "",
+   "closed": true
   },
   "e82a61fd62bf": {
    "title": "Assistant Professor - Molecular Nutrition",
@@ -9880,7 +9887,7 @@
    "region": "US",
    "id": "43911ae248b8",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "7925f69889b6": {
@@ -9903,7 +9910,7 @@
    "region": "US",
    "id": "7925f69889b6",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "15c81dbd6b81": {
@@ -9929,7 +9936,7 @@
    "category": "药物设计/化学/蛋白",
    "id": "15c81dbd6b81",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "c1986225156c": {
@@ -9952,7 +9959,7 @@
    "region": "US",
    "id": "c1986225156c",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "40fe7ea0e983": {
@@ -9975,7 +9982,7 @@
    "region": "未知",
    "id": "40fe7ea0e983",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "90475e1d5520": {
@@ -9998,7 +10005,7 @@
    "region": "未知",
    "id": "90475e1d5520",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "3ee2aa28a7ed": {
@@ -10021,7 +10028,7 @@
    "region": "US",
    "id": "3ee2aa28a7ed",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "e427819f84d6": {
@@ -10044,7 +10051,7 @@
    "region": "US",
    "id": "e427819f84d6",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "ca14028176ee": {
@@ -10070,7 +10077,7 @@
    "category": "研发·生物/湿实验",
    "id": "ca14028176ee",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "e785809214f3": {
@@ -10122,7 +10129,7 @@
    "region": "US",
    "id": "69100ea20841",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "5ea2b3e81de4": {
@@ -10146,7 +10153,7 @@
    "region": "US",
    "id": "5ea2b3e81de4",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "2f05e1518a96": {
@@ -10197,7 +10204,7 @@
    "category": "研发·计算/生信/ML",
    "id": "b0a5e587a02c",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "8f8783ef7267": {
@@ -10220,7 +10227,7 @@
    "region": "US",
    "id": "8f8783ef7267",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "665fdac6d4b7": {
@@ -10243,7 +10250,7 @@
    "region": "US",
    "id": "665fdac6d4b7",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "53266042e435": {
@@ -10266,7 +10273,7 @@
    "region": "US",
    "id": "53266042e435",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "ebf251b7e6ee": {
@@ -10290,7 +10297,7 @@
    "region": "未知",
    "id": "ebf251b7e6ee",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "497d2ee41663": {
@@ -10442,7 +10449,7 @@
    "region": "未知",
    "id": "7785504aba61",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "a341f41a3a90": {
@@ -10465,7 +10472,7 @@
    "region": "未知",
    "id": "a341f41a3a90",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "ad88d540a3c5": {
@@ -10488,7 +10495,7 @@
    "region": "未知",
    "id": "ad88d540a3c5",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "254fcad5fb16": {
@@ -10511,7 +10518,7 @@
    "region": "未知",
    "id": "254fcad5fb16",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": ""
   },
   "cf4279175bcb": {
@@ -10534,17 +10541,104 @@
    "region": "US",
    "id": "cf4279175bcb",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
+   "status": ""
+  },
+  "7a877a697863": {
+   "title": "Assistant Professor in Bioinformatics and Computational Biology",
+   "org": "University of Maryland, Baltimore County",
+   "location": "Catonsville, Maryland",
+   "url": "https://jobs.sciencecareers.org/job/681559/assistant-professor-in-bioinformatics-and-computational-biology/",
+   "description": "$90,000 - $96,000 commensurate with experience.: University of Maryland, Baltimore County: The Department of Biological Sciences at the University of Maryland Baltimore County(UMBC) invites applications for a tenure-track Assistant Profes... Catonsville, Maryland",
+   "posted": "2026-12-10",
+   "deadline": "",
+   "source": "Science Careers",
+   "kind": "faculty",
+   "role": "faculty",
+   "score": 12,
+   "hits": [
+    "bioinformatic",
+    "computational biolog"
+   ],
+   "level": "Tenure-track / Asst Prof",
+   "salary": "$90,000 - $96,000",
+   "region": "US",
+   "id": "7a877a697863",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "status": ""
+  },
+  "e72980e23040": {
+   "title": "Assistant, Associate, or Full Professor of Applied Statistics, Operations Research, and Data Science, Department of Mathematics",
+   "org": "US Coast Guard Academy",
+   "location": "New London, CT",
+   "url": "https://www.higheredjobs.com/details.cfm?JobCode=179636853",
+   "description": "[Data Science] US Coast Guard Academy (New London, CT)",
+   "posted": "2026-12-09",
+   "deadline": "",
+   "source": "HigherEdJobs",
+   "kind": "faculty",
+   "role": "faculty",
+   "score": 2,
+   "hits": [
+    "data scien"
+   ],
+   "level": "Faculty / PI",
+   "salary": "",
+   "region": "US",
+   "id": "e72980e23040",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "status": ""
+  },
+  "e4e73b840d8c": {
+   "title": "Assistant Professor (Tenure Track): Broad Area - Data Science (HDSI)",
+   "org": "University of California, San Diego",
+   "location": "San Diego, CA",
+   "url": "https://www.higheredjobs.com/details.cfm?JobCode=179636708",
+   "description": "[Data Science] University of California, San Diego (San Diego, CA)",
+   "posted": "2026-12-09",
+   "deadline": "",
+   "source": "HigherEdJobs",
+   "kind": "faculty",
+   "role": "faculty",
+   "score": 2,
+   "hits": [
+    "data scien"
+   ],
+   "level": "Tenure-track / Asst Prof",
+   "salary": "",
+   "region": "US",
+   "id": "e4e73b840d8c",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "status": ""
+  },
+  "c2b551e52f66": {
+   "title": "Assistant or Associate Professor level in the field of cryo-electron tomography",
+   "org": "UdeM — Biochemistry and Molecular Medicine",
+   "location": "Montréal, Quebec H3C1J4, Canada",
+   "url": "https://academicjobsonline.org/ajo/UdeM/Biochemistry%20and%20Molecular%20Medicine/33654",
+   "description": "[Tenured/Tenure-track faculty] Become an Assistant or Associate Professor of cryo-electron tomography One of the first French-language faculties of medicine in the world, the Faculty of medicine at Université de Montréal offers a dynamic environment where teaching, research, innovation and clinical practice come together, fostering interdisciplinary collaboration and high-impact projects. The Faculty provides a setting conducive to the development of academic careers and to active participation in advancing knowledge and mastering the skills needed to improve health care. The Department of Biochemistry and Molecular Medicine offers a dynamic, world-class environment for research and teaching in biochemistry, molecular medicine, human genetics and bioinformatics. It is a top performer in biomedical research and the only centre in Quebec to offer a postdoctoral program in clinical biochemistry. The Courtois Institute for Biomedical Innovation aims to unravel the mysteries of life through cutting edge fundamental research centered on our key research areas. Day-to-day responsibilities =========================== Through your undergraduate and graduate-level teaching, and your research activities, you will contribute to the faculty’s pursuit of excellence. Furthermore, you will promote your discipline and actively participate in the daily activities of a renowned institution. As such, you will: • Actively teach at all levels within the Department of Biochemistry and Molecular Medicine; • Supervise undergraduat",
+   "posted": "2026-12-10",
+   "deadline": "2027-01-08",
+   "source": "AcademicJobsOnline",
+   "kind": "faculty",
+   "role": "faculty",
+   "score": 3,
+   "hits": [
+    "bioinformatic"
+   ],
+   "level": "Faculty / PI",
+   "salary": "",
+   "region": "非美国",
+   "id": "c2b551e52f66",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
    "status": ""
   }
  },
  "runs": [
-  {
-   "at": "2026-10-10T16:17",
-   "fetched": 153,
-   "new": 4,
-   "total": 215
-  },
   {
    "at": "2026-10-11T16:41",
    "fetched": 149,
@@ -10898,6 +10992,12 @@
    "fetched": 95,
    "new": 5,
    "total": 412
+  },
+  {
+   "at": "2026-12-11T04:27",
+   "fetched": 94,
+   "new": 4,
+   "total": 416
   }
  ]
 }

@@ -4464,11 +4464,9 @@
    "source": "Workday",
    "kind": "industry",
    "role": "industry",
-   "score": 11,
+   "score": 6,
    "hits": [
-    "bioinformatic",
-    "computational biolog",
-    "genomic"
+    "bioinformatic"
    ],
    "level": "Senior / Lead",
    "salary": "",
@@ -8896,9 +8894,8 @@
    "category": "产品/市场/商务",
    "id": "75d7ea5b0334",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-11-15",
-   "status": "",
-   "closed": true
+   "last_seen": "2026-12-16",
+   "status": ""
   },
   "b53eff37e712": {
    "title": "Assistant Professor of Biology - Microbial Genetics/Genomics",
@@ -10412,7 +10409,7 @@
    "category": "产品/市场/商务",
    "id": "9b456b289c3f",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-16",
    "status": ""
   },
   "1d8aa673b1cb": {
@@ -10779,15 +10776,84 @@
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16",
    "status": ""
+  },
+  "26c84a7da1a9": {
+   "title": "Assistant Professor – Cancer Biology – Wake Forest University School of Medicine (WFUSM)",
+   "org": "Advocate Health",
+   "location": "",
+   "url": "https://jobs.sciencecareers.org/job/681621/assistant-professor-cancer-biology-wake-forest-university-school-of-medicine-wfusm-/",
+   "description": "Salary commensurate with experience: Advocate Health: Recruiting an Assistant Professor (tenure-track) in the areas of immuno-oncology, therapeutic development, and druggable target discovery. Atrium Health Wake Forest Baptist – Medical Center Blvd, Winston Salem, NC 27157",
+   "posted": "2026-12-15",
+   "deadline": "",
+   "source": "Science Careers",
+   "kind": "faculty",
+   "role": "faculty",
+   "score": 5,
+   "hits": [
+    "cancer biolog",
+    "oncolog"
+   ],
+   "level": "Tenure-track / Asst Prof",
+   "salary": "",
+   "region": "US",
+   "id": "26c84a7da1a9",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "status": ""
+  },
+  "f33a067464a3": {
+   "title": "Scientist I, Translational Biology",
+   "org": "Lila Sciences",
+   "location": "Cambridge, MA USA",
+   "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4548721009",
+   "description": "Your Impact at LILA We are seeking a driven and scientifically rigorous Associate Scientist with deep flow cytometry and cross-species tissue handling expertise to join our translational biology team. In this role, flow cytometry and ex vivo tissue processing are your core disciplines: you will independently isolate and process cells from liver, spleen, and whole blood across mouse, rat, NHP, and human samples, and execute complex multi-parameter panels to interrogate LNP uptake, cellular delivery, immune activation, and phenotypic response across in vitro and ex vivo models. Working closely with team leadership, you will help develop and refine assay strategy, contribute to experimental design, and complement this with a broader immunoassay and cell biology toolkit to evaluate lipid nanoparticle (LNP) delivery and therapeutic function. Beyond hands-on execution, you will interpret and contextualize data to inform project direction and partner with leadership to advance key scientific questions. You will help shape LILA's high-throughput, data-rich discovery workflows at the intersection of biology, automation, and AI, while mentoring junior team members on flow and tissue-processing technique and best practices. What You'll Be Building Serve as a flow cytometry subject-matter expert: independently execute high-dimensional, multi-parameter panels to assess cell viability, LNP uptake, transfection/expression, immune activation, and marker phenotyping across primary and immorta",
+   "posted": "2026-12-16",
+   "deadline": "",
+   "source": "Greenhouse",
+   "kind": "industry",
+   "department": "Autonomous Science Platform",
+   "role": "industry",
+   "score": 4,
+   "hits": [
+    "immunolog",
+    "single-cell"
+   ],
+   "level": "Scientist",
+   "salary": "$108,000",
+   "region": "US",
+   "category": "临床/转化/医学",
+   "id": "f33a067464a3",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "status": ""
+  },
+  "d7b3717b27e4": {
+   "title": "Director, Program Management, ILS",
+   "org": "Illumina",
+   "location": "US - California - San Diego",
+   "url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---California---San-Diego/Director--Program-Management--ILS_43933-JOB",
+   "description": "What if the work you did every day could impact the lives of people you know? Or all of humanity? At Illumina, we are expanding access to genomic technology to realize health equity for billions of people around the world. Our efforts enable life-changing discoveries that are transforming human health through the early detection and diagnosis of diseases and new treatment options for patients. Working at Illumina means being part of something bigger than yourself. Every person, in every role, has the opportunity to make a difference. Surrounded by extraordinary people, inspiring leaders, and world changing projects, you will do more and become more than you ever thought possible. The Director, Program & Project Management leads the global program and project management function for Illumina Laboratory Services (ILS), translating ILS strategy into executable global portfolio. This leader will be responsible for a portfolio of strategic initiatives that enable the growth, transformation and operational effectiveness of the ILS business. Projects will span laboratory infrastructure, new services and technology, and business systems. The Director will establish world-class program and portfolio management practices for ILS, including governance, resource and capacity planning, financial management, portfolio reporting, tools and executive-level decision support. Responsibilities: Strategic Portfolio Leadership Partner with the GM of ILS and ILS Leadership Team to translate ILS st",
+   "posted": "2026-12-14",
+   "deadline": "",
+   "source": "Workday",
+   "kind": "industry",
+   "role": "industry",
+   "score": 5,
+   "hits": [
+    "bioinformatic",
+    "genomic"
+   ],
+   "level": "Senior / Lead",
+   "salary": "$170,600 - $255,800",
+   "region": "US",
+   "category": "临床/转化/医学",
+   "id": "d7b3717b27e4",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "status": ""
   }
  },
  "runs": [
-  {
-   "at": "2026-10-16T15:26",
-   "fetched": 174,
-   "new": 10,
-   "total": 243
-  },
   {
    "at": "2026-10-17T14:15",
    "fetched": 175,
@@ -11141,6 +11207,12 @@
    "fetched": 92,
    "new": 1,
    "total": 421
+  },
+  {
+   "at": "2026-12-16T20:21",
+   "fetched": 95,
+   "new": 3,
+   "total": 424
   }
  ]
 }

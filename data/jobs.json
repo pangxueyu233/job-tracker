@@ -1271,7 +1271,7 @@
    "level": "Senior / Lead",
    "id": "dfdfc42db281",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "",
    "salary": "$305,800- $392,100",
    "region": "US",
@@ -1300,7 +1300,7 @@
    "level": "Senior / Lead",
    "id": "bae5d342f2c7",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "",
    "salary": "$337,700- $432,900",
    "region": "US",
@@ -1326,7 +1326,7 @@
    "level": "Scientist",
    "id": "537daea661b7",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "",
    "salary": "$ 170,000 - $ 247,000",
    "region": "US",
@@ -1406,7 +1406,7 @@
    "level": "Scientist",
    "id": "1459e0a1a4c7",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "",
    "salary": "",
    "region": "US",
@@ -1466,7 +1466,7 @@
    "level": "Senior / Lead",
    "id": "f3d6d0eee942",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "",
    "salary": "$380,000-$420,000",
    "region": "US",
@@ -1491,7 +1491,7 @@
    "level": "Senior / Lead",
    "id": "bbf61f9169df",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "",
    "salary": "$196,500 to $242,500",
    "region": "US",
@@ -1580,7 +1580,7 @@
    "level": "Scientist",
    "id": "50c2906fb2ca",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "",
    "salary": "$121,250 to $159,500",
    "region": "US",
@@ -1638,7 +1638,7 @@
    "level": "Senior / Lead",
    "id": "f65a53313495",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "",
    "salary": "$263,500 to $325,500",
    "region": "US",
@@ -1839,7 +1839,7 @@
    "level": "Senior / Lead",
    "id": "1522c19c3186",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "",
    "salary": "",
    "region": "US",
@@ -1866,7 +1866,7 @@
    "level": "Scientist",
    "id": "33ab3684e31d",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "",
    "salary": "",
    "region": "非美国",
@@ -1892,7 +1892,7 @@
    "level": "Scientist",
    "id": "750502d11671",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "",
    "salary": "",
    "region": "非美国",
@@ -2245,7 +2245,8 @@
    "salary": "$176,000",
    "region": "US",
    "category": "研发·计算/生信/ML",
-   "department": "AI"
+   "department": "AI",
+   "closed": true
   },
   "cf8bcfd5618e": {
    "title": "ML Scientist, Nucleic Acid Design",
@@ -2293,7 +2294,7 @@
    "level": "Senior / Lead",
    "id": "3bae5bd41e54",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "",
    "salary": "$204,000",
    "region": "US",
@@ -2349,7 +2350,7 @@
    "level": "Scientist",
    "id": "709a35beb89d",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "",
    "salary": "$228,000",
    "region": "US",
@@ -2513,7 +2514,7 @@
    "level": "Scientist",
    "id": "7961bde2ef20",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "",
    "salary": "$130,600 – $183,800",
    "region": "US",
@@ -3150,12 +3151,11 @@
    "level": "Senior / Lead",
    "id": "8de63b232f18",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-12-18",
    "status": "",
    "salary": "232,500 USD",
    "region": "US",
-   "category": "研发·计算/生信/ML",
-   "closed": true
+   "category": "研发·计算/生信/ML"
   },
   "51007ec9e29a": {
    "title": "Senior Research Scientist, High Content Imaging",
@@ -4830,7 +4830,7 @@
    "category": "产品/市场/商务",
    "id": "cbe2f8ef8750",
    "first_seen": "2026-10-06",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "341167e2a28b": {
@@ -5346,7 +5346,8 @@
    "id": "ec40bd6fa5d2",
    "first_seen": "2026-10-07",
    "last_seen": "2026-12-03",
-   "status": ""
+   "status": "",
+   "closed": true
   },
   "e2dce5e64a1d": {
    "title": "Senior Patent Counsel / Director, Intellectual Property",
@@ -5604,7 +5605,7 @@
    "category": "研发·计算/生信/ML",
    "id": "0510abcf21c6",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "ea57e4948146": {
@@ -6274,7 +6275,7 @@
    "category": "研发·计算/生信/ML",
    "id": "e1083688a5c4",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "4896b872fe7a": {
@@ -6832,7 +6833,7 @@
    "region": "US",
    "id": "f9ed1d6031ef",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "9b2641097e4f": {
@@ -7011,7 +7012,7 @@
    "category": "药物设计/化学/蛋白",
    "id": "b7ea91f9a2b6",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "3d3e12421d41": {
@@ -7042,7 +7043,8 @@
    "id": "3d3e12421d41",
    "first_seen": "2026-10-21",
    "last_seen": "2026-12-03",
-   "status": ""
+   "status": "",
+   "closed": true
   },
   "edd802d7d790": {
    "title": "Assistant Professor - Harnessing the Power of Synthetic Biology",
@@ -7115,7 +7117,7 @@
    "category": "研发·计算/生信/ML",
    "id": "7a460ea5de5b",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "b668e0e6e457": {
@@ -7191,7 +7193,7 @@
    "category": "研发·计算/生信/ML",
    "id": "80f1e72eda05",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "8e7ba036577b": {
@@ -7349,7 +7351,7 @@
    "region": "US",
    "id": "8060153120b2",
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "26d7478f1fbc": {
@@ -7422,7 +7424,7 @@
    "category": "软件/数据工程",
    "id": "835d48efd535",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "646ef97fc766": {
@@ -7445,7 +7447,7 @@
    "region": "US",
    "id": "646ef97fc766",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "c6cea2fb03d3": {
@@ -7593,7 +7595,7 @@
    "category": "研发·计算/生信/ML",
    "id": "e5c9dc52c735",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "fc3c80d5d960": {
@@ -7743,7 +7745,8 @@
    "id": "5d6cab7d5d9d",
    "first_seen": "2026-10-30",
    "last_seen": "2026-12-03",
-   "status": ""
+   "status": "",
+   "closed": true
   },
   "4591bb9350f5": {
    "title": "Senior Scientist I/II, Hematology- Target Biology and Discovery",
@@ -7847,7 +7850,8 @@
    "id": "26f054bf83a7",
    "first_seen": "2026-10-31",
    "last_seen": "2026-12-03",
-   "status": ""
+   "status": "",
+   "closed": true
   },
   "d1e2f7e10354": {
    "title": "Assistant Professor of Statistics & Data Science",
@@ -8026,7 +8030,7 @@
    "category": "临床/转化/医学",
    "id": "6cb65c7bdf45",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "7e05f743145e": {
@@ -8050,7 +8054,8 @@
    "id": "7e05f743145e",
    "first_seen": "2026-11-04",
    "last_seen": "2026-12-03",
-   "status": ""
+   "status": "",
+   "closed": true
   },
   "3ecb3fc4eb75": {
    "title": "Associate Director,  Portfolio  Pathology",
@@ -8249,7 +8254,7 @@
    "category": "研发·生物/湿实验",
    "id": "31129cbc9e0f",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "b4be104f506c": {
@@ -8418,7 +8423,7 @@
    "category": "项目/运营/管理",
    "id": "7630b166c47d",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "91d6d9d33e0d": {
@@ -8846,7 +8851,7 @@
    "category": "临床/转化/医学",
    "id": "10dfa9f8ea26",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "3ba87611a91b": {
@@ -9067,7 +9072,7 @@
    "region": "US",
    "id": "5c3a0989f649",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "009bd2ddc9b7": {
@@ -9118,7 +9123,7 @@
    "category": "研发·计算/生信/ML",
    "id": "76ff4fc63480",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "f9a3411c6fe3": {
@@ -9144,7 +9149,7 @@
    "category": "研发·计算/生信/ML",
    "id": "f9a3411c6fe3",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "b0d90f99bbe3": {
@@ -9260,7 +9265,7 @@
    "region": "未知",
    "id": "3df58609b61b",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "49e7432df0e5": {
@@ -9283,7 +9288,7 @@
    "region": "US",
    "id": "49e7432df0e5",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "3b9763bf5ff0": {
@@ -9306,7 +9311,7 @@
    "region": "未知",
    "id": "3b9763bf5ff0",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "796a4de2c4e5": {
@@ -9329,7 +9334,7 @@
    "region": "未知",
    "id": "796a4de2c4e5",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "03beeb3db260": {
@@ -9380,7 +9385,7 @@
    "category": "研发·生物/湿实验",
    "id": "9a9c02ce88a6",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "f7d28737f7f6": {
@@ -9403,7 +9408,7 @@
    "region": "US",
    "id": "f7d28737f7f6",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "ffbcb230fa88": {
@@ -9427,7 +9432,7 @@
    "region": "未知",
    "id": "ffbcb230fa88",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "cddfc3167325": {
@@ -9452,7 +9457,7 @@
    "region": "未知",
    "id": "cddfc3167325",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "0dd2bdd5eb7b": {
@@ -9477,7 +9482,7 @@
    "region": "未知",
    "id": "0dd2bdd5eb7b",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "40684cceed4a": {
@@ -9529,7 +9534,7 @@
    "region": "US",
    "id": "0568bf7c889a",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "f8bf47a84147": {
@@ -9552,7 +9557,7 @@
    "region": "US",
    "id": "f8bf47a84147",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "cfcec01a4bd5": {
@@ -9577,7 +9582,7 @@
    "region": "未知",
    "id": "cfcec01a4bd5",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "b3001a8c3712": {
@@ -9600,7 +9605,7 @@
    "region": "US",
    "id": "b3001a8c3712",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "d75c64aac897": {
@@ -9623,7 +9628,7 @@
    "region": "US",
    "id": "d75c64aac897",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "d410d0a8b64e": {
@@ -9650,7 +9655,7 @@
    "category": "临床/转化/医学",
    "id": "d410d0a8b64e",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "8e50409bd420": {
@@ -9756,7 +9761,7 @@
    "region": "US",
    "id": "51539d2b0835",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "9f2a906d7ba3": {
@@ -9779,7 +9784,7 @@
    "region": "US",
    "id": "9f2a906d7ba3",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "ea9af1656966": {
@@ -9802,7 +9807,7 @@
    "region": "US",
    "id": "ea9af1656966",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "bdadaf29aafe": {
@@ -9902,7 +9907,7 @@
    "region": "US",
    "id": "43911ae248b8",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "7925f69889b6": {
@@ -9925,7 +9930,7 @@
    "region": "US",
    "id": "7925f69889b6",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "15c81dbd6b81": {
@@ -9951,7 +9956,7 @@
    "category": "药物设计/化学/蛋白",
    "id": "15c81dbd6b81",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "c1986225156c": {
@@ -9974,7 +9979,7 @@
    "region": "US",
    "id": "c1986225156c",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "40fe7ea0e983": {
@@ -9997,7 +10002,7 @@
    "region": "未知",
    "id": "40fe7ea0e983",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "90475e1d5520": {
@@ -10020,7 +10025,7 @@
    "region": "未知",
    "id": "90475e1d5520",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "3ee2aa28a7ed": {
@@ -10066,7 +10071,7 @@
    "region": "US",
    "id": "e427819f84d6",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "ca14028176ee": {
@@ -10092,7 +10097,7 @@
    "category": "研发·生物/湿实验",
    "id": "ca14028176ee",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "e785809214f3": {
@@ -10144,7 +10149,7 @@
    "region": "US",
    "id": "69100ea20841",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "5ea2b3e81de4": {
@@ -10168,7 +10173,7 @@
    "region": "US",
    "id": "5ea2b3e81de4",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "2f05e1518a96": {
@@ -10219,7 +10224,7 @@
    "category": "研发·计算/生信/ML",
    "id": "b0a5e587a02c",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "8f8783ef7267": {
@@ -10242,7 +10247,7 @@
    "region": "US",
    "id": "8f8783ef7267",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "665fdac6d4b7": {
@@ -10265,7 +10270,7 @@
    "region": "US",
    "id": "665fdac6d4b7",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "53266042e435": {
@@ -10288,7 +10293,7 @@
    "region": "US",
    "id": "53266042e435",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "ebf251b7e6ee": {
@@ -10312,7 +10317,7 @@
    "region": "未知",
    "id": "ebf251b7e6ee",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "497d2ee41663": {
@@ -10464,7 +10469,7 @@
    "region": "未知",
    "id": "7785504aba61",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "a341f41a3a90": {
@@ -10487,7 +10492,7 @@
    "region": "未知",
    "id": "a341f41a3a90",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "ad88d540a3c5": {
@@ -10510,7 +10515,7 @@
    "region": "未知",
    "id": "ad88d540a3c5",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "254fcad5fb16": {
@@ -10533,7 +10538,7 @@
    "region": "未知",
    "id": "254fcad5fb16",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "cf4279175bcb": {
@@ -10556,7 +10561,7 @@
    "region": "US",
    "id": "cf4279175bcb",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "7a877a697863": {
@@ -10580,7 +10585,7 @@
    "region": "US",
    "id": "7a877a697863",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "e72980e23040": {
@@ -10603,7 +10608,7 @@
    "region": "US",
    "id": "e72980e23040",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "e4e73b840d8c": {
@@ -10626,7 +10631,7 @@
    "region": "US",
    "id": "e4e73b840d8c",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "c2b551e52f66": {
@@ -10649,7 +10654,7 @@
    "region": "未知",
    "id": "c2b551e52f66",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "b9159dcf5724": {
@@ -10672,7 +10677,7 @@
    "region": "US",
    "id": "b9159dcf5724",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "c4fa39bc6e27": {
@@ -10695,7 +10700,7 @@
    "region": "US",
    "id": "c4fa39bc6e27",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "a745e748ea30": {
@@ -10718,7 +10723,7 @@
    "region": "US",
    "id": "a745e748ea30",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "ac38e38d79e6": {
@@ -10750,7 +10755,7 @@
    "category": "临床/转化/医学",
    "id": "ac38e38d79e6",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "f48a4865a6af": {
@@ -10778,7 +10783,7 @@
    "category": "临床/转化/医学",
    "id": "f48a4865a6af",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "26c84a7da1a9": {
@@ -10802,7 +10807,7 @@
    "region": "US",
    "id": "26c84a7da1a9",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "f33a067464a3": {
@@ -10828,7 +10833,7 @@
    "category": "临床/转化/医学",
    "id": "f33a067464a3",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": ""
   },
   "d7b3717b27e4": {
@@ -10876,17 +10881,69 @@
    "region": "US",
    "id": "fc3073fd7076",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
+   "status": ""
+  },
+  "b7b21fef42c3": {
+   "title": "Senior Director, Human Computational Biology and Genetics",
+   "org": "Calico",
+   "location": "South San Francisco, CA",
+   "url": "https://www.calicolabs.com/careers/?gh_jid=8991456002",
+   "description": "Who We Are: Calico (Calico Life Sciences LLC) is an Alphabet-founded research and development company whose mission is to harness advanced technologies and model systems to increase our understanding of the biology that controls human aging. Calico will use that knowledge to devise interventions that enable people to lead longer and healthier lives.&nbsp; Calico’s highly innovative technology labs, its commitment to curiosity-driven discovery science and, with academic and industry partners, its vibrant drug-development pipeline, together create an inspiring and exciting place to catalyze and enable medical breakthroughs. Position Description: We are seeking a Senior Director of Human Computational Biology and Genetics to lead the human data-driven arm of our target discovery and drug development efforts. In this role you will lead a talented team of computational scientists in the analysis of large human multimodal data sets (genetics, proteomics, imaging phenotypes, biomarkers, etc.) to help uncover the molecular architecture of aging and age-related diseases. You will exploit and further develop strong cross-functional relationships with colleagues in research, development, human biology, and computational sciences at Calico. Working closely with AI/ML colleagues, you will have the opportunity to leverage Alphabet’s extensive computational resources and intellectual expertise, fostering a highly collaborative environment at the intersection of computing and biology. You wi",
+   "posted": "2026-12-17",
+   "deadline": "",
+   "source": "Greenhouse",
+   "kind": "industry",
+   "department": "COMPUTING",
+   "role": "industry",
+   "score": 18,
+   "hits": [
+    "bioinformatic",
+    "computational biolog",
+    "data scien",
+    "genomic",
+    "immunolog",
+    "machine learning",
+    "oncolog",
+    "single cell"
+   ],
+   "level": "Senior / Lead",
+   "salary": "$357,000 - $371,000",
+   "region": "US",
+   "category": "研发·计算/生信/ML",
+   "id": "b7b21fef42c3",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": ""
+  },
+  "be60e8e196cd": {
+   "title": "Associate Director / Director, Customer Program Management, Life Sciences",
+   "org": "Lila Sciences",
+   "location": "Cambridge, MA USA",
+   "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4184652009",
+   "description": "Your Impact at LILA Lila Sciences is looking for an Associate Director / Director, Customer Delivery Management to join our Customer Delivery &amp; Success function and lead our life sciences partnerships. In this role, you're bringing Lila's science into the real world with pharmaceutical and biotech partners. This is a senior, hands-on role that sits at the center of high-value, multi-year therapeutic partnerships: you will be the primary face of Lila to the partner, the owner of complex programs spanning multiple concurrent projects, and a founding contributor to how Lila delivers for customers as we scale. This is not a lightweight account management role. Our therapeutic programs are deeply technical, highly consultative, and carry significant scientific and commercial stakes. Partners rely on you to understand where the science is, where the program is headed, and what it will take to get there. You'll coordinate across a wide set of internal teams (e.g., AI/ML researchers, experimentalists, automation engineers, software, product) while owning the partner relationship end to end and shaping where it grows next. The role has three core dimensions: Partner engagement and growth: serving as the primary conduit to the partner, managing the relationship holistically, and recognizing and shaping opportunities to mature the engagement. Operational oversight: driving cross-functional operational excellence across fast-moving, multidisciplinary therapeutic programs so that deli",
+   "posted": "2026-03-17",
+   "deadline": "",
+   "source": "Greenhouse",
+   "kind": "industry",
+   "department": "Corporate Development",
+   "role": "industry",
+   "score": 4,
+   "hits": [
+    "computational biolog",
+    "machine learning"
+   ],
+   "level": "Senior / Lead",
+   "salary": "$148,000",
+   "region": "US",
+   "category": "产品/市场/商务",
+   "id": "be60e8e196cd",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
    "status": ""
   }
  },
  "runs": [
-  {
-   "at": "2026-10-18T14:37",
-   "fetched": 162,
-   "new": 0,
-   "total": 248
-  },
   {
    "at": "2026-10-19T17:32",
    "fetched": 170,
@@ -11240,6 +11297,12 @@
    "fetched": 81,
    "new": 1,
    "total": 425
+  },
+  {
+   "at": "2026-12-18T16:48",
+   "fetched": 85,
+   "new": 2,
+   "total": 427
   }
  ]
 }

@@ -1273,7 +1273,7 @@
    "level": "Senior / Lead",
    "id": "dfdfc42db281",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "",
    "salary": "$305,800- $392,100",
    "region": "US",
@@ -1302,7 +1302,7 @@
    "level": "Senior / Lead",
    "id": "bae5d342f2c7",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "",
    "salary": "$337,700- $432,900",
    "region": "US",
@@ -1328,7 +1328,7 @@
    "level": "Scientist",
    "id": "537daea661b7",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "",
    "salary": "$ 170,000 - $ 247,000",
    "region": "US",
@@ -1408,7 +1408,7 @@
    "level": "Scientist",
    "id": "1459e0a1a4c7",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "",
    "salary": "",
    "region": "US",
@@ -1468,7 +1468,7 @@
    "level": "Senior / Lead",
    "id": "f3d6d0eee942",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "",
    "salary": "$380,000-$420,000",
    "region": "US",
@@ -1493,7 +1493,7 @@
    "level": "Senior / Lead",
    "id": "bbf61f9169df",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "",
    "salary": "$196,500 to $242,500",
    "region": "US",
@@ -1582,7 +1582,7 @@
    "level": "Scientist",
    "id": "50c2906fb2ca",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "",
    "salary": "$121,250 to $159,500",
    "region": "US",
@@ -1640,7 +1640,7 @@
    "level": "Senior / Lead",
    "id": "f65a53313495",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "",
    "salary": "$263,500 to $325,500",
    "region": "US",
@@ -1841,7 +1841,7 @@
    "level": "Senior / Lead",
    "id": "1522c19c3186",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "",
    "salary": "$178,000 - $189,000",
    "region": "US",
@@ -1868,7 +1868,7 @@
    "level": "Scientist",
    "id": "33ab3684e31d",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "",
    "salary": "",
    "region": "非美国",
@@ -1894,7 +1894,7 @@
    "level": "Scientist",
    "id": "750502d11671",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "",
    "salary": "",
    "region": "非美国",
@@ -2296,7 +2296,7 @@
    "level": "Senior / Lead",
    "id": "3bae5bd41e54",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "",
    "salary": "$204,000",
    "region": "US",
@@ -2352,7 +2352,7 @@
    "level": "Scientist",
    "id": "709a35beb89d",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "",
    "salary": "$228,000",
    "region": "US",
@@ -2517,7 +2517,7 @@
    "level": "Scientist",
    "id": "7961bde2ef20",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "",
    "salary": "$130,600 – $183,800",
    "region": "US",
@@ -2712,7 +2712,7 @@
    "level": "Senior / Lead",
    "id": "f215d6eed4f6",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-31",
    "status": "",
    "salary": "$155,600 - $233,400",
    "region": "US",
@@ -3080,7 +3080,8 @@
    "status": "",
    "salary": "",
    "region": "非美国",
-   "category": "产品/市场/商务"
+   "category": "产品/市场/商务",
+   "closed": true
   },
   "427ac6d24b23": {
    "title": "Scientist 1 - Assay R&D",
@@ -4469,9 +4470,11 @@
    "source": "Workday",
    "kind": "industry",
    "role": "industry",
-   "score": 6,
+   "score": 11,
    "hits": [
-    "bioinformatic"
+    "bioinformatic",
+    "computational biolog",
+    "genomic"
    ],
    "level": "Senior / Lead",
    "salary": "",
@@ -4479,7 +4482,7 @@
    "category": "研发·计算/生信/ML",
    "id": "be66eddee306",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "88f7ddb1bfdd": {
@@ -5266,7 +5269,7 @@
    "category": "研发·计算/生信/ML",
    "id": "9bf165eda32a",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "f7c77d8baff0": {
@@ -5323,7 +5326,8 @@
    "id": "3b327a79c155",
    "first_seen": "2026-10-07",
    "last_seen": "2026-12-16",
-   "status": ""
+   "status": "",
+   "closed": true
   },
   "ec40bd6fa5d2": {
    "title": "Scientific AI Platform Lead, Data Science, Disease Area X",
@@ -5611,7 +5615,7 @@
    "category": "研发·计算/生信/ML",
    "id": "0510abcf21c6",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "ea57e4948146": {
@@ -6282,7 +6286,7 @@
    "category": "研发·计算/生信/ML",
    "id": "e1083688a5c4",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "4896b872fe7a": {
@@ -6840,7 +6844,7 @@
    "region": "US",
    "id": "f9ed1d6031ef",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "9b2641097e4f": {
@@ -7020,7 +7024,7 @@
    "category": "药物设计/化学/蛋白",
    "id": "b7ea91f9a2b6",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "3d3e12421d41": {
@@ -7125,7 +7129,7 @@
    "category": "研发·计算/生信/ML",
    "id": "7a460ea5de5b",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "b668e0e6e457": {
@@ -7201,7 +7205,7 @@
    "category": "研发·计算/生信/ML",
    "id": "80f1e72eda05",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "8e7ba036577b": {
@@ -7433,7 +7437,7 @@
    "category": "研发·计算/生信/ML",
    "id": "835d48efd535",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "646ef97fc766": {
@@ -7604,7 +7608,7 @@
    "category": "研发·计算/生信/ML",
    "id": "e5c9dc52c735",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "fc3c80d5d960": {
@@ -7726,7 +7730,8 @@
    "id": "318182106736",
    "first_seen": "2026-10-29",
    "last_seen": "2026-12-16",
-   "status": ""
+   "status": "",
+   "closed": true
   },
   "5d6cab7d5d9d": {
    "title": "Scientific AI Platform Lead, Data Science, Disease Area X",
@@ -8039,7 +8044,7 @@
    "category": "临床/转化/医学",
    "id": "6cb65c7bdf45",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "7e05f743145e": {
@@ -8268,7 +8273,7 @@
    "category": "研发·生物/湿实验",
    "id": "31129cbc9e0f",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "b4be104f506c": {
@@ -8318,16 +8323,16 @@
    "category": "临床/转化/医学",
    "id": "45fde3810cac",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "6a5d65a1c50a": {
    "title": "Senior Machine Learning Research Scientist",
    "org": "Pfizer",
-   "location": "United States - Washington – Bothell; United States - California - San Diego; United States - Massachusetts - Cambridge; United States - Connecticut - Groton; United States - New York - Pearl River; United States - New York - New York City",
+   "location": "United States - Washington – Bothell; United States - New York - New York City; United States - California - San Diego; United States - Massachusetts - Cambridge; Greece - Thessaloniki Pylaia; Germany - Berlin; United Kingdom - London - Apex",
    "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/United-States---Washington--Bothell/Senior-Machine-Learning-Research-Scientist_4967518-1",
    "description": "Build AI That Could Help Transform the Future of Medicine Frontier AI is changing what’s possible in science, and few places let you apply it to a problem as consequential as human health. Pfizer is one of them. We have decades of world-class biology and chemistry, rich biomedical data and the global reach to get medicines to patients. We are pairing them with the newest advances in AI and we are doing it along with the world’s leaders in building medicine. At Pfizer, we believe the next generation of scientific breakthroughs will be powered by advances in artificial intelligence. From foundation models and multimodal learning to biological reasoning and agentic systems, AI has the potential to fundamentally change how we discover, develop, and deliver medicines to patients. As a Senior Machine Learning Research Scientist, you will help create the scientific foundations behind that future at Pfizer. We are not looking for one clever model for one clever problem or applying existing models to a single problem. You will develop, extend, and rigorously evaluate advanced AI methods that generate new scientific insights, accelerate experimentation, and enable better decision-making across the drug discovery and development lifecycle. We are building AI that compounds. A method, benchmark or model that works in one disease area should become a foundation that can impact across oncology, immunology/inflammation, internal medicine, vaccines and beyond. You’ll design for that! Working",
-   "posted": "2026-11-06",
+   "posted": "2026-12-22",
    "deadline": "",
    "source": "Workday",
    "kind": "industry",
@@ -8346,17 +8351,16 @@
    "category": "研发·计算/生信/ML",
    "id": "6a5d65a1c50a",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-11-20",
-   "status": "",
-   "closed": true
+   "last_seen": "2026-12-31",
+   "status": ""
   },
   "9dcb7c070302": {
    "title": "Senior Principal Machine Learning Scientist",
    "org": "Pfizer",
-   "location": "United States - Washington – Bothell; United States - California - San Diego; United States - Massachusetts - Cambridge; United States - Connecticut - Groton; United States - New York - Pearl River; United States - New York - New York City",
+   "location": "United States - Washington – Bothell; United States - New York - New York City; United States - California - San Diego; United States - Massachusetts - Cambridge; Greece - Thessaloniki Pylaia; Germany - Berlin; United Kingdom - London - Apex",
    "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/United-States---Washington--Bothell/Senior-Principal-Machine-Learning-Scientist_4967514-1",
    "description": "Build AI That Could Help Transform the Future of Medicine Frontier AI is changing what’s possible in science, and few places let you apply it to a problem as consequential as human health. Pfizer is one of them. We have decades of world-class biology and chemistry, rich biomedical data and the global reach to get medicines to patients. We are pairing them with the newest advances in AI and we are doing it along with the world’s leaders in building medicine. At Pfizer, we believe the next generation of scientific breakthroughs will be powered by advances in artificial intelligence. From foundation models and multimodal learning to biological reasoning and agentic systems, AI has the potential to fundamentally change how we discover, develop, and deliver medicines to patients. As a Senior Principal Machine Learning Scientist, you will help create the scientific foundations behind that future at Pfizer. We are not looking for one clever model for one clever problem or applying existing models to a single problem. You will develop, extend, and rigorously evaluate advanced AI methods that generate new scientific insights, accelerate experimentation, and enable better decision-making across the drug discovery and development lifecycle. We are building AI that compounds. A method, benchmark or model that works in one disease area should become a foundation that can impact across oncology, immunology/inflammation, internal medicine, vaccines and beyond. You’ll design for that! Workin",
-   "posted": "2026-11-06",
+   "posted": "2026-12-22",
    "deadline": "",
    "source": "Workday",
    "kind": "industry",
@@ -8375,9 +8379,8 @@
    "category": "研发·计算/生信/ML",
    "id": "9dcb7c070302",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-11-20",
-   "status": "",
-   "closed": true
+   "last_seen": "2026-12-31",
+   "status": ""
   },
   "014effcf6825": {
    "title": "Associate Director & Senior Principal Data Science, AI for Biologics",
@@ -8429,7 +8432,7 @@
    "category": "项目/运营/管理",
    "id": "7630b166c47d",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "91d6d9d33e0d": {
@@ -8454,7 +8457,7 @@
    "category": "研发·计算/生信/ML",
    "id": "91d6d9d33e0d",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "f50e137cda43": {
@@ -8865,7 +8868,7 @@
    "category": "临床/转化/医学",
    "id": "10dfa9f8ea26",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "3ba87611a91b": {
@@ -8918,7 +8921,8 @@
    "id": "75d7ea5b0334",
    "first_seen": "2026-11-13",
    "last_seen": "2026-12-16",
-   "status": ""
+   "status": "",
+   "closed": true
   },
   "b53eff37e712": {
    "title": "Assistant Professor of Biology - Microbial Genetics/Genomics",
@@ -9090,7 +9094,7 @@
    "region": "US",
    "id": "5c3a0989f649",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "009bd2ddc9b7": {
@@ -9115,7 +9119,8 @@
    "id": "009bd2ddc9b7",
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-16",
-   "status": ""
+   "status": "",
+   "closed": true
   },
   "76ff4fc63480": {
    "title": "Principal Software Engineer, Applied AI",
@@ -9141,7 +9146,7 @@
    "category": "研发·计算/生信/ML",
    "id": "76ff4fc63480",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "f9a3411c6fe3": {
@@ -9167,7 +9172,7 @@
    "category": "研发·计算/生信/ML",
    "id": "f9a3411c6fe3",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "b0d90f99bbe3": {
@@ -9215,7 +9220,8 @@
    "id": "312b058cd793",
    "first_seen": "2026-11-17",
    "last_seen": "2026-12-16",
-   "status": ""
+   "status": "",
+   "closed": true
   },
   "a793726a7dc5": {
    "title": "Faculty Position in Microbiology/Immunology",
@@ -9238,7 +9244,8 @@
    "id": "a793726a7dc5",
    "first_seen": "2026-11-17",
    "last_seen": "2026-12-16",
-   "status": ""
+   "status": "",
+   "closed": true
   },
   "2245eede5e31": {
    "title": "Open Rank Faculty Position in Biostatistics, Data Science & Epidemiology",
@@ -9405,7 +9412,7 @@
    "category": "研发·生物/湿实验",
    "id": "9a9c02ce88a6",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "f7d28737f7f6": {
@@ -9625,7 +9632,7 @@
    "region": "US",
    "id": "b3001a8c3712",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "d75c64aac897": {
@@ -9675,7 +9682,7 @@
    "category": "临床/转化/医学",
    "id": "d410d0a8b64e",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "8e50409bd420": {
@@ -9781,7 +9788,7 @@
    "region": "US",
    "id": "51539d2b0835",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "9f2a906d7ba3": {
@@ -9977,7 +9984,7 @@
    "category": "药物设计/化学/蛋白",
    "id": "15c81dbd6b81",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "c1986225156c": {
@@ -10000,7 +10007,7 @@
    "region": "US",
    "id": "c1986225156c",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "40fe7ea0e983": {
@@ -10023,7 +10030,7 @@
    "region": "未知",
    "id": "40fe7ea0e983",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "90475e1d5520": {
@@ -10046,7 +10053,7 @@
    "region": "未知",
    "id": "90475e1d5520",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "3ee2aa28a7ed": {
@@ -10069,7 +10076,7 @@
    "region": "US",
    "id": "3ee2aa28a7ed",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "e427819f84d6": {
@@ -10092,7 +10099,7 @@
    "region": "US",
    "id": "e427819f84d6",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "ca14028176ee": {
@@ -10118,7 +10125,7 @@
    "category": "研发·生物/湿实验",
    "id": "ca14028176ee",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "e785809214f3": {
@@ -10171,7 +10178,7 @@
    "region": "US",
    "id": "69100ea20841",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "5ea2b3e81de4": {
@@ -10195,7 +10202,7 @@
    "region": "US",
    "id": "5ea2b3e81de4",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "2f05e1518a96": {
@@ -10247,7 +10254,7 @@
    "category": "研发·计算/生信/ML",
    "id": "b0a5e587a02c",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "8f8783ef7267": {
@@ -10270,7 +10277,7 @@
    "region": "US",
    "id": "8f8783ef7267",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "665fdac6d4b7": {
@@ -10293,7 +10300,7 @@
    "region": "US",
    "id": "665fdac6d4b7",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "53266042e435": {
@@ -10316,7 +10323,7 @@
    "region": "US",
    "id": "53266042e435",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "ebf251b7e6ee": {
@@ -10340,7 +10347,7 @@
    "region": "未知",
    "id": "ebf251b7e6ee",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "497d2ee41663": {
@@ -10364,7 +10371,7 @@
    "category": "研发·计算/生信/ML",
    "id": "497d2ee41663",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "fe6bc4ea82a8": {
@@ -10389,7 +10396,8 @@
    "id": "fe6bc4ea82a8",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-16",
-   "status": ""
+   "status": "",
+   "closed": true
   },
   "e012512264ab": {
    "title": "Sr. Clinical Genomic Scientist, Gene & Variant Curation Strategy",
@@ -10412,7 +10420,7 @@
    "category": "临床/转化/医学",
    "id": "e012512264ab",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "9b456b289c3f": {
@@ -10439,7 +10447,8 @@
    "id": "9b456b289c3f",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-16",
-   "status": ""
+   "status": "",
+   "closed": true
   },
   "1d8aa673b1cb": {
    "title": "Senior Scientist (Assay R&D)",
@@ -10490,7 +10499,7 @@
    "region": "未知",
    "id": "7785504aba61",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "a341f41a3a90": {
@@ -10513,7 +10522,7 @@
    "region": "未知",
    "id": "a341f41a3a90",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "ad88d540a3c5": {
@@ -10536,7 +10545,7 @@
    "region": "未知",
    "id": "ad88d540a3c5",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "254fcad5fb16": {
@@ -10559,7 +10568,7 @@
    "region": "未知",
    "id": "254fcad5fb16",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "cf4279175bcb": {
@@ -10606,7 +10615,7 @@
    "region": "US",
    "id": "7a877a697863",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "e72980e23040": {
@@ -10629,7 +10638,7 @@
    "region": "US",
    "id": "e72980e23040",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "e4e73b840d8c": {
@@ -10652,7 +10661,7 @@
    "region": "US",
    "id": "e4e73b840d8c",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "c2b551e52f66": {
@@ -10675,7 +10684,7 @@
    "region": "未知",
    "id": "c2b551e52f66",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "b9159dcf5724": {
@@ -10721,7 +10730,7 @@
    "region": "US",
    "id": "c4fa39bc6e27",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "a745e748ea30": {
@@ -10744,7 +10753,7 @@
    "region": "US",
    "id": "a745e748ea30",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "ac38e38d79e6": {
@@ -10776,7 +10785,7 @@
    "category": "临床/转化/医学",
    "id": "ac38e38d79e6",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "f48a4865a6af": {
@@ -10804,7 +10813,7 @@
    "category": "临床/转化/医学",
    "id": "f48a4865a6af",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "26c84a7da1a9": {
@@ -10828,7 +10837,7 @@
    "region": "US",
    "id": "26c84a7da1a9",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "f33a067464a3": {
@@ -10854,7 +10863,7 @@
    "category": "临床/转化/医学",
    "id": "f33a067464a3",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "d7b3717b27e4": {
@@ -10880,7 +10889,8 @@
    "id": "d7b3717b27e4",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16",
-   "status": ""
+   "status": "",
+   "closed": true
   },
   "fc3073fd7076": {
    "title": "Tenure Track Open Rank Faculty Position in Big Data/AI/Bioinformatics",
@@ -10902,7 +10912,7 @@
    "region": "US",
    "id": "fc3073fd7076",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "b7b21fef42c3": {
@@ -10934,7 +10944,7 @@
    "category": "研发·计算/生信/ML",
    "id": "b7b21fef42c3",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "be60e8e196cd": {
@@ -10960,7 +10970,7 @@
    "category": "产品/市场/商务",
    "id": "be60e8e196cd",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "1ee73256fb1e": {
@@ -10983,7 +10993,7 @@
    "region": "US",
    "id": "1ee73256fb1e",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "20ed05c0864d": {
@@ -11006,7 +11016,7 @@
    "region": "US",
    "id": "20ed05c0864d",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "5541e8958c7d": {
@@ -11029,7 +11039,7 @@
    "region": "US",
    "id": "5541e8958c7d",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "8e28030fc6bf": {
@@ -11052,7 +11062,7 @@
    "region": "US",
    "id": "8e28030fc6bf",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "834f9f360ea5": {
@@ -11075,7 +11085,7 @@
    "region": "US",
    "id": "834f9f360ea5",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "376acf394f79": {
@@ -11098,7 +11108,7 @@
    "region": "US",
    "id": "376acf394f79",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "d9153cef20ac": {
@@ -11126,7 +11136,7 @@
    "category": "临床/转化/医学",
    "id": "d9153cef20ac",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "5ad3227c32ae": {
@@ -11150,7 +11160,7 @@
    "category": "研发·计算/生信/ML",
    "id": "5ad3227c32ae",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "6bb4e23126b0": {
@@ -11226,7 +11236,7 @@
    "region": "未知",
    "id": "6ac37f95f8f7",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "0e6475425250": {
@@ -11249,7 +11259,7 @@
    "region": "US",
    "id": "0e6475425250",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "32f8eb2f8a9e": {
@@ -11272,7 +11282,7 @@
    "region": "US",
    "id": "32f8eb2f8a9e",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "2178bca7fb70": {
@@ -11299,7 +11309,7 @@
    "category": "临床/转化/医学",
    "id": "2178bca7fb70",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "7a51c3bd6aa9": {
@@ -11326,7 +11336,7 @@
    "category": "临床/转化/医学",
    "id": "7a51c3bd6aa9",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "2e602a6c1e42": {
@@ -11350,7 +11360,7 @@
    "category": "研发·计算/生信/ML",
    "id": "2e602a6c1e42",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-31",
    "status": ""
   },
   "0af161661d01": {
@@ -11373,17 +11383,94 @@
    "region": "US",
    "id": "0af161661d01",
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
+   "status": ""
+  },
+  "cf1c6a95a442": {
+   "title": "Staff Bioinformatics Scientist -- Clinical Genomics",
+   "org": "Illumina",
+   "location": "2 Locations",
+   "url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---California---San-Diego/Staff-Bioinformatics-Scientist----Clinical-Genomics_44098-JOB-1",
+   "description": "",
+   "posted": "",
+   "deadline": "",
+   "source": "Workday",
+   "kind": "industry",
+   "role": "industry",
+   "score": 10,
+   "hits": [
+    "bioinformatic",
+    "genomic"
+   ],
+   "level": "Senior / Lead",
+   "salary": "",
+   "region": "未知",
+   "category": "临床/转化/医学",
+   "id": "cf1c6a95a442",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "status": ""
+  },
+  "a6f0b1804ab7": {
+   "title": "Scientist Biology",
+   "org": "Pfizer",
+   "location": "United States - California - San Diego",
+   "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/United-States---California---San-Diego/Scientist-Biology_4968886-2",
+   "description": "ROLE SUMMARY The Oncology Research Unit is seeking a highly motivated and scientifically curious Scientist (R3) to join the Tumor Immune Interface – Immune Engagers biology team and contribute to the discovery and advancement of novel immune-oncology therapeutics. The successful candidate will be a hands-on experimental scientist with strong expertise in cancer biology, immunology and/or cell biology who can independently design, execute, analyze and troubleshoot cell-based studies that generate high-quality, decision-enabling data for multidisciplinary drug-discovery programs. The Scientist will work in a highly collaborative environment with colleagues across biology, protein engineering, translational sciences, computational biology and other partner lines. The role provides an opportunity to develop mechanistic understanding of emerging therapeutic targets and modalities and translate that understanding into experimentally testable hypotheses that inform target validation, molecule characterization, mechanism of action and candidate progression. What You Will Achieve You will contribute to immune-oncology drug-discovery programs by combining rigorous experimental biology with scientific problem solving. You will develop and apply fit-for-purpose cellular and molecular assays, interpret experimental findings in the context of disease biology and therapeutic mechanism, and communicate conclusions and recommendations to project teams. How You Will Achieve It Independently de",
+   "posted": "2026-12-14",
+   "deadline": "",
+   "source": "Workday",
+   "kind": "industry",
+   "role": "industry",
+   "score": 9,
+   "hits": [
+    "cancer biolog",
+    "computational biolog",
+    "genomic",
+    "immunolog",
+    "oncolog"
+   ],
+   "level": "Scientist",
+   "salary": "$79,400",
+   "region": "US",
+   "category": "临床/转化/医学",
+   "id": "a6f0b1804ab7",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "status": ""
+  },
+  "5f889c7cf3ff": {
+   "title": "Associate Director—Machine Learning Research",
+   "org": "Pfizer",
+   "location": "United States - New York - Pearl River",
+   "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/United-States---New-York---Pearl-River/Associate-Director-Machine-Learning-Research_4968823",
+   "description": "POSITION SUMMARY Vaccines Research is seeking a highly innovative and technically accomplished Al/ML Engineering leader to accelerate the transformation of scientific data into a strategic asset for AI-driven vaccine discovery and development. This role sits at the intersection of artificial intelligence, data engineering, and vaccine science. Embedded within Vaccines Research and supporting viral/bacterial vaccine programs, the successful candidate will lead implementation of a modern Al-ready research data ecosystem that enables advanced analytics, predictive modeling, generative AI applications, and agentic scientific workflows. Vaccine research generates exceptionally diverse data, including antigen and pathogen sequences, immunological assays, omics datasets, imaging data, laboratory workflows, electronic lab notebooks, and study metadata. The scientific value lies not within individual datasets, but in the ability to connect, contextualize, and operationalize information across these modalities. You will partner closely with Scientists, Bioinformaticians, Digital teams, and enterprise stakeholders to establish data foundations that make research data discoverable, interoperable, reusable, and Al-ready. These capabilities will power next-generation predictive and translational models that inform vaccine design, candidate prioritization, and decision-making across the research portfolio. WHAT YOU\"LL DO Lead Research Data Al-Readiness Strategy and Implementation Drive impl",
+   "posted": "2026-12-21",
+   "deadline": "",
+   "source": "Workday",
+   "kind": "industry",
+   "role": "industry",
+   "score": 14,
+   "hits": [
+    "bioinformatic",
+    "computational biolog",
+    "data scien",
+    "immunolog",
+    "machine learning",
+    "multi-omic",
+    "systems biolog"
+   ],
+   "level": "Senior / Lead",
+   "salary": "$139,100",
+   "region": "US",
+   "category": "研发·计算/生信/ML",
+   "id": "5f889c7cf3ff",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
    "status": ""
   }
  },
  "runs": [
-  {
-   "at": "2026-10-31T16:09",
-   "fetched": 170,
-   "new": 3,
-   "total": 303
-  },
   {
    "at": "2026-11-01T17:11",
    "fetched": 170,
@@ -11737,6 +11824,12 @@
    "fetched": 78,
    "new": 1,
    "total": 444
+  },
+  {
+   "at": "2026-12-31T18:50",
+   "fetched": 91,
+   "new": 3,
+   "total": 447
   }
  ]
 }
